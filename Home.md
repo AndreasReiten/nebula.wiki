@@ -6,8 +6,8 @@ This wiki is the main source of documentation for developers working with (or co
 
 ***
 
-* **System requirements**
 * **Getting started (Using the program)**
 * **Getting started (Constributing)** 
 * **Obtaining executables**
 * **Troubleshooting**
+* **System requirements**
