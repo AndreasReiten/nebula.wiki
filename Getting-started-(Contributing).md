@@ -1,0 +1,1 @@
+This page should help contributors to get started
