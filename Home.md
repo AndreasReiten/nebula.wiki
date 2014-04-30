@@ -6,8 +6,8 @@ This wiki is the main source of documentation for developers working with (or co
 
 ***
 
-* **Getting started (Using the program)**
-* [**Getting Started (Contributing)**](https://github.com/Natnux/nebula/wiki/Getting-started-%28Contributing%29)
+* **Getting started**
+* **Contributing**
 * **Obtaining executables**
 * **Troubleshooting**
 * **System requirements**
