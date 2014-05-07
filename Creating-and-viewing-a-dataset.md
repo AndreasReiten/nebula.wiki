@@ -8,3 +8,6 @@ Next hit the "Set", "Read", and "Project"  buttons, or simply the one marked "Al
 
 ![Reconstructing](https://googledrive.com/host/0B1Q5RR8dIR7lN0dLTkVKVDVGMFU/snapshot2.png)
 
+Upon completion (to be continued...)
+
+![View](https://googledrive.com/host/0B1Q5RR8dIR7lN0dLTkVKVDVGMFU/snapshot7.png)
