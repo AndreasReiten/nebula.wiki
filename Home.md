@@ -6,6 +6,7 @@ This wiki is the main source of documentation for developers working with (or co
 
 ***
 * [**Getting started**](Getting-started)
+* [**Create a dataset**](Creating-and-viewing-a-dataset)
 * **Contributing**
 * **Obtaining executables**
 * **Troubleshooting**
