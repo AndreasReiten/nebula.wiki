@@ -5,3 +5,5 @@ Nebula is written in C++ and has three dependencies:
 
 Additionally, the program requires a graphics card to run computations in OpenCL.
 If the above dependencies are met, it should be fairly straightforward to build and run Nebula.  
+
+![Nebula](https://googledrive.com/host/0B1Q5RR8dIR7lN0dLTkVKVDVGMFU/screenshot_2014_04_05_14_00_25.jpg)
