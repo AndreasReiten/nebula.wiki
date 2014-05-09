@@ -8,6 +8,6 @@ Next hit the "Set", "Read", and "Project"  buttons, or simply the one marked "Al
 
 ![Reconstructing](https://googledrive.com/host/0B1Q5RR8dIR7lN0dLTkVKVDVGMFU/snapshot2.png)
 
-The program is now ready to extract a sparse voxel octtree (svo) from the reconstructed data. To do so select a suitable octree level in the settings (a hint is given during reconstruction), and click the "Voxelize" button. Save the svo and open it in the visualization tab.
+The program is now ready to extract a sparse voxel octtree (svo) from the reconstructed data. To do so select a suitable octree level in the settings (a hint is given during reconstruction), and click the "Voxelize" button. Save the svo and open it again through the visualization tab.
 
 ![View](https://googledrive.com/host/0B1Q5RR8dIR7lN0dLTkVKVDVGMFU/snapshot7.png)
