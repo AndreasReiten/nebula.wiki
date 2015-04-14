@@ -1,8 +1,8 @@
-Home
+**Nebula: reconstruction and visualization of scattering data in reciprocal space**
 
-Welcome to Nebula - an open-source program used to reconstruct and visualize diffuse X-ray scattering in three-dimensional reciprocal space.  
+Welcome to Nebula - an open-source program used to reconstruct and visualize X-ray scattering in three-dimensional reciprocal space.  
 
-This wiki is the main source of documentation for developers working with (or contributing to) the Nebula project. The links below should be useful for anyone looking to get familiar with the software.
+This wiki aims to be the main source of tutorials for users and documentation for developers forking or contributing to the Nebula project. The links below should be useful.
 
 ***
 * [**Getting started**](Getting-started)
