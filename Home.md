@@ -11,3 +11,5 @@ This wiki aims to be the main source of tutorials for users and documentation fo
 * **Obtaining executables**
 * **Troubleshooting**
 * **System requirements**
+
+The software is published in the [Journal of Applied Crystallography](http://scripts.iucr.org/cgi-bin/paper?S1600576715001788).
